@@ -1,0 +1,34 @@
+# JavaScript dependencies and generated Next.js output
+node_modules/
+.next/
+out/
+build/
+coverage/
+.turbo/
+
+# Python environments, bytecode, and test caches
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local databases and runtime logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Local environment files (keep committed examples)
+.env
+.env.*
+!.env.example
+
+# Local editor and OS state
+.DS_Store
+Thumbs.db
+
+# Next.js-generated agent guidance
+frontend/AGENTS.md
+frontend-showcase/AGENTS.md

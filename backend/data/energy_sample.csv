@@ -1,0 +1,4 @@
+machine_id,timestamp,kwh,operating_hours,production_volume
+Machine A,2026-12-01 08:00:00,68.5,0.9,19
+Machine B,2026-12-01 08:00:00,145.2,1.0,11
+Machine C,2026-12-01 08:00:00,74.1,0.85,18
